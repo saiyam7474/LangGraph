@@ -1,0 +1,347 @@
+# End-to-End Engineering Contribution Analysis & HTML Report Generation
+
+I want you to perform a comprehensive, end-to-end analysis of my engineering contributions across the entire project and generate a professional, presentation-ready HTML report.
+
+**Project URL:** https://github.com/jpmchase/ (use the actual project URL configured in the current workspace)
+
+This project contains multiple repositories. I want you to analyze every repository associated with this project, not just the repository currently open in the workspace.
+
+The objective is to create a complete and data-driven report showcasing the amount of work I have delivered, my engineering contributions, ownership, impact, consistency, and overall involvement across the team.
+
+This report may be presented to senior leadership and management. Therefore, accuracy, completeness, meaningful metrics, and professional presentation are extremely important.
+
+## 1. Repository Discovery & Scope
+
+- Identify every repository belonging to or associated with this project.
+- Analyze all repositories that I have contributed to.
+- Do not restrict the analysis to the currently opened repository.
+- Identify my contributions using my GitHub username, email addresses associated with my commits, and other reliable identity information available in the environment.
+- Analyze the complete available contribution history, preferably covering my entire tenure in the team.
+- Identify repositories where I made direct contributions as well as repositories where I contributed through PRs, reviews, configuration changes, infrastructure changes, or deployments.
+- Do not overlook repositories containing AI-related work, UI development, backend services, automation, infrastructure, testing, documentation, or other engineering activities.
+
+## 2. Git Contribution Analysis
+
+For every repository, calculate and report:
+
+1. Total commits authored by me.
+2. Total days on which I was actively contributing.
+3. First and last contribution dates.
+4. Number of unique weeks and months with contributions.
+5. Total files changed.
+6. Total lines of code added.
+7. Total lines of code deleted.
+8. Net lines of code contributed.
+9. Number of branches created, wherever available.
+10. Number of significant features, fixes, enhancements, refactoring, and configuration changes delivered.
+11. Contribution distribution over time (monthly and quarterly).
+12. Most active contribution periods.
+
+Also categorize my commits into meaningful engineering categories:
+
+- New feature development
+- Bug fixes
+- UI/Frontend development
+- Backend development
+- AI/ML and Agentic AI-related work
+- Infrastructure and DevOps
+- Automation
+- Testing and test coverage
+- Performance optimization
+- Refactoring and code quality
+- Documentation
+- Configuration and deployment changes
+
+Use commit messages, changed files, diffs, and surrounding code context to classify the work.
+
+Do not rely exclusively on commit messages when determining the nature of a contribution.
+
+## 3. Pull Request (PR) Analysis
+
+Identify all PRs created by me across every repository.
+
+For each repository, calculate:
+
+- Total PRs created.
+- PRs successfully merged.
+- PRs closed without merging.
+- PRs currently open.
+- PRs reviewed by me, if review information is accessible.
+- Average PR merge time, where timestamps are available.
+- Total files changed across merged PRs.
+- Total additions and deletions across PRs.
+- Major features or engineering improvements delivered through these PRs.
+
+Identify significant PRs and explain their purpose, implementation, and impact.
+
+Provide links to individual PRs wherever possible.
+
+Avoid double-counting commits that appear in multiple PR-related metrics.
+
+## 4. Deployment & Release Contributions
+
+Analyze deployment and release-related activities across all repositories.
+
+Identify:
+
+- Total deployments initiated or executed by me.
+- Successful deployments.
+- Failed deployments.
+- Deployment frequency.
+- Environments involved (Development, QA, UAT, Production, etc.).
+- Release and version contributions.
+- CI/CD pipeline changes made by me.
+- Jenkins or other pipeline-related contributions.
+- Deployment automation and operational improvements.
+
+Use available GitHub Actions, Jenkins integrations, deployment logs, release history, or other accessible sources.
+
+Clearly distinguish between deployments personally triggered by me and deployments performed automatically by CI/CD pipelines following my changes.
+
+Do not attribute a deployment to me merely because my code was included in it.
+
+## 5. SNOW / ServiceNow Contribution Analysis
+
+Analyze my ServiceNow (SNOW) activities wherever the relevant data is accessible.
+
+Identify:
+
+- Total SNOW requests or tickets created by me.
+- Change requests raised.
+- Change requests approved or implemented.
+- Incidents created or resolved by me.
+- Service requests and other relevant work items.
+- Changes associated with deployments.
+- Production support and operational activities.
+- Links between SNOW changes and related PRs, commits, and deployments, wherever possible.
+
+Differentiate between tickets I created, tickets I implemented, tickets I approved, and tickets I merely participated in.
+
+If ServiceNow data is not accessible from the available environment, explicitly mention this limitation rather than estimating the numbers.
+
+## 6. AI, UI & Other Engineering Contributions
+
+This section is particularly important.
+
+Perform a detailed examination of all repositories to identify the actual engineering work I have done, including work that may not be obvious from commit counts.
+
+Specifically analyze:
+
+**AI / Agentic AI Contributions**
+- AI-related implementations and integrations.
+- Agentic AI features and workflows.
+- LLM integrations and API usage.
+- AI-powered automation.
+- Prompt engineering and AI-assisted workflows.
+- Any AI-related experimentation or feature development.
+
+**UI / Frontend Contributions**
+- UI components developed or modified.
+- New screens, pages, and user-facing functionality.
+- Frontend integrations with backend APIs.
+- UI bug fixes and enhancements.
+- Improvements in user experience.
+
+**Backend & Platform Contributions**
+- APIs and services developed or modified.
+- Business logic implementation.
+- Database and data-related changes.
+- Integrations between services.
+- Architecture and infrastructure improvements.
+- Performance, reliability, and scalability improvements.
+
+**Other Contributions**
+- Test automation.
+- Code quality improvements.
+- Security enhancements.
+- Configuration management.
+- Build and release automation.
+- Documentation and knowledge sharing.
+
+For each meaningful contribution, explain:
+1. What I worked on.
+2. Which repository it belongs to.
+3. What problem it addressed.
+4. What was implemented.
+5. What technical skills or technologies were involved.
+6. What measurable or qualitative impact it had.
+
+Do not simply list files or commit messages. Translate technical activities into understandable engineering achievements.
+
+## 7. Repository-Wise Contribution Breakdown
+
+Create a consolidated table covering every repository.
+
+Include the following columns:
+
+- Repository name.
+- Primary purpose of the repository.
+- Number of commits authored.
+- Active contribution days.
+- PRs created.
+- PRs merged.
+- Lines added.
+- Lines deleted.
+- Major contribution categories.
+- Key features or improvements delivered.
+
+Sort repositories by my overall contribution volume.
+
+Also provide an overall consolidated summary across all repositories.
+
+## 8. Engineering Impact & Achievement Summary
+
+Go beyond raw numbers.
+
+Identify my most significant engineering achievements across the entire project.
+
+Highlight:
+
+- Major features delivered.
+- Complex technical implementations.
+- Important bugs resolved.
+- AI and UI initiatives.
+- Automation and operational improvements.
+- Performance and reliability improvements.
+- Cross-repository contributions.
+- Ownership and end-to-end delivery.
+- Contributions that improved developer productivity or team efficiency.
+
+Where possible, connect my technical work to measurable business or engineering impact.
+
+Clearly distinguish between verified quantitative impact and qualitative observations.
+
+Do not manufacture business impact or claim improvements that cannot be supported by available evidence.
+
+## 9. Contribution Timeline
+
+Build a chronological timeline of my contributions.
+
+Show:
+
+- Monthly commits.
+- Monthly PRs created and merged.
+- Active contribution days.
+- Major features delivered.
+- Deployment activities.
+- Significant milestones.
+
+Identify periods of high activity and demonstrate how my responsibilities and contributions evolved over time.
+
+## 10. Comparison & Context
+
+Where reliable and accessible team-wide data exists, provide context for my contributions compared with other contributors.
+
+Potential comparison metrics:
+
+- Commit volume.
+- PR volume.
+- Active contribution days.
+- Code additions and deletions.
+- Repository coverage.
+- Review contributions.
+
+However:
+- Do not make misleading comparisons.
+- Use the same time period and metric definitions for everyone.
+- Do not equate lines of code with engineering productivity.
+- Do not rank engineers solely on commit counts or LOC.
+- Highlight the nature, complexity, and impact of contributions alongside quantitative metrics.
+
+If team-wide data is unavailable, skip this section rather than inventing comparisons.
+
+## 11. HTML Report Requirements
+
+Generate a complete, standalone HTML document named:
+
+**engineering_contribution_report.html**
+
+The report must be professional enough to present directly to senior management, directors, and leadership.
+
+Use a clean, modern enterprise-style dashboard with:
+
+**A. Executive Summary**
+- Total repositories analyzed.
+- Total commits.
+- Total active contribution days.
+- Total PRs created and merged.
+- Total deployments attributed to me.
+- Total SNOW activities, if accessible.
+- Major engineering contribution categories.
+
+**B. Visual Dashboard**
+Include meaningful charts and visualizations:
+
+- Repository-wise contribution distribution.
+- Monthly commit activity.
+- Monthly PR activity.
+- Engineering contribution category breakdown.
+- Additions vs deletions.
+- Deployment activity over time.
+- Contribution timeline.
+
+**C. Detailed Repository Analysis**
+A separate section for every repository with detailed metrics and key contributions.
+
+**D. Major Achievements**
+A well-written section describing my most impactful engineering work in management-friendly language.
+
+**E. Technical Contributions**
+Detailed AI, UI, backend, infrastructure, automation, and other engineering work.
+
+**F. Activity Timeline**
+A chronological view of my contributions and milestones.
+
+**G. Methodology & Data Sources**
+Clearly document:
+- Data sources used.
+- Date range analyzed.
+- How commits and active days were calculated.
+- How PRs were counted.
+- How deployments were attributed.
+- Any assumptions, exclusions, or data limitations.
+
+## 12. Accuracy & Data Validation
+
+This is a critical requirement.
+
+- Do not fabricate any metric.
+- Do not assume that all commits represent unique work.
+- Do not count merge commits as separate authored contributions unless justified.
+- Deduplicate PRs and deployments.
+- Exclude automated bot commits from my personal contribution totals.
+- Distinguish authored commits from commits merely merged by me.
+- Account for multiple email addresses associated with my Git identity where possible.
+- Verify totals against the underlying source data.
+- Clearly label unavailable metrics as "Data Not Available".
+- Include the reporting period and metric definitions.
+- Provide traceability through links to repositories, commits, PRs, releases, and other source records wherever possible.
+
+If access to GitHub APIs, repository history, Jenkins, ServiceNow, or other systems is restricted, identify exactly what is inaccessible.
+
+Do not silently skip repositories or data sources.
+
+## 13. Execution Instructions
+
+I want you to actually perform the analysis, not just provide me with a plan or sample report.
+
+Follow this execution sequence:
+
+1. Discover all repositories associated with the project.
+2. Identify my GitHub identity and associated commit emails.
+3. Collect the available data from all repositories.
+4. Analyze commits, PRs, reviews, deployments, releases, SNOW activities, and code changes.
+5. Perform contribution categorization and impact analysis.
+6. Validate and consolidate all metrics.
+7. Generate the final standalone HTML report.
+8. Verify that the HTML renders correctly and that all charts, tables, links, and sections work.
+
+If the analysis is too large to perform in one pass, process repositories in batches and maintain a consolidated dataset so that no repository is missed.
+
+Do not stop after analyzing only the first few repositories.
+
+Do not generate a report using incomplete data without clearly disclosing the coverage limitations.
+
+Save the final HTML file in the current workspace.
+
+**Final expectation:** I want a comprehensive, evidence-backed report that clearly demonstrates everything I have contributed to this team and project, both quantitatively and qualitatively. Someone reading the report should understand not just how much activity I generated, but what engineering work I actually delivered, how broad my contributions were, and what impact they had.
